@@ -1,0 +1,7 @@
+print("Alexa Muciño Meza")
+print("FORTALEZAS: Creatividad, Empatia")
+print("DEBILIDADES: Ser sensible")
+print("LOGROS: Tener buenas calificaciones")
+print("MUSICA: Reggaeton, R&B ,Pop ")
+print("ARTISTA FAVORITO: Jose Jose")
+print("RESUMEN VACACIONES: Fui a visitar a mis abuelos y hermanas, Vi una serie de 5 temporadas ")
