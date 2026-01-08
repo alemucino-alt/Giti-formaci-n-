@@ -1,0 +1,6 @@
+print("Aurora Serrano Ramirez")
+print("dibujar y confianza")
+print("problemas de comunicacion")
+print("sacar buenas calificaciones")
+print("pop , lana del rey y the weekend")
+print(" sali con mi familia , fui de compras,recogi mi cuarto ,lave mi ropa.")
